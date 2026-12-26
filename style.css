@@ -159,7 +159,7 @@ footer p { color: #68776e; font-size: 11px; margin: 22px 0 0; }
 
 @font-face {
   font-family: 'Diavlo Name';
-  src: url('/assets/diavlo-name.woff2') format('woff2');
+  src: url('assets/diavlo-name.woff2') format('woff2');
   font-style: normal;
   font-weight: 700;
   font-display: swap;
